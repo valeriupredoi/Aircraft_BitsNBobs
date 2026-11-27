@@ -93,6 +93,8 @@ The journey was particularly symbolic:
 
 This was the same aircraft Franks had flown during the 1999 F-117 rescue.
 
+<https://www.acc.af.mil/News/Article/2599337/a-legend-retires-mh-60g-pave-hawk-tail-number-009-soars-one-last-time/>
+
 At retirement, it had accumulated:
 - **32 years of service**
 - **Approximately 11,000 flight hours**
