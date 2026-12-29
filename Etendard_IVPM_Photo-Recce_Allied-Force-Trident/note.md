@@ -5,13 +5,13 @@
 
 ### Mission over Kosovo
 
-Absolutely. The Étendard IVP's contribution to Operation Allied Force in 1999 is quite interesting, particularly because these were among the last operational missions flown by the type before its retirement.
+The Étendard IVPM's contribution to Operation Allied Force in 1999 is quite interesting, particularly because these were among the last operational missions flown by the type before its retirement.
 
-The French Navy deployed four Étendard IVP reconnaissance aircraft from **16F (Flottille 16)** aboard *Foch*, under Operation Trident.
+The French Navy deployed four Étendard IVPM reconnaissance aircraft from **16F (Flottille 16)** aboard *Foch*, under Operation Trident.
 
 Their job was tactical photographic reconnaissance over Kosovo and the Federal Republic of Yugoslavia, complementing the strike missions flown by the Super Étendards.
 
-There is an important distinction: these weren't strategic reconnaissance flights at extreme altitude like those flown by the Mirage IVP. The Étendard IVP was doing tactical, daylight, good-weather photographic reconnaissance.
+There is an important distinction: these weren't strategic reconnaissance flights at extreme altitude like those flown by the Mirage IVPM. The Étendard IVPM was doing tactical, daylight, good-weather photographic reconnaissance.
 
 ## **What did they actually do?**
 
@@ -70,13 +70,7 @@ The historical account identifies:
 - 109 with 19.
 - 115 with 18.
 
-Be careful interpreting these as Kosovo-only totals: the aircraft had also participated in the earlier Balkan operations, and the markings are not a clean breakdown of the 54 Kosovo missions.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://www.escadrilles.org\&sz=32)
-
-Escadrilles+1
-
-
+Be careful interpreting these as Kosovo-only totals: the aircraft had also participated in the earlier Balkan operations, and the markings are not a clean breakdown of the 54 Kosovo missions.
 
 ## **Sources worth keeping**
 
