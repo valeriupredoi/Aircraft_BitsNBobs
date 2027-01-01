@@ -43,7 +43,7 @@ Two individual leads are worth retaining:
 
 The Romanian article in *Aeronautica* magazine, no. 5 (1993), in the section „Apărarea românească”, reproduces a German order of battle for 23 August 1944.
 
-It explicitly lists 2./NJG 100 under the command of Jagdabschnittsführer Rumänien, alongside IV./NJG 6, II./JG 301 and Romanian night- and day-fighter units. This independently confirms that the Staffel was still part of the Romanian night-defence organisation on the eve of the coup. The article does not provide the Staffel's strength, individual aircraft, codes or precise airfield on that date, but <https://ww2.dk> does, for the entire Gruppe I.
+It explicitly lists 2./NJG 100 under the command of Jagdabschnittsführer Rumänien, alongside IV./NJG 6, II./JG 301 and Romanian night- and day-fighter units. This independently confirms that the Staffel was still part of the Romanian night-defence organisation on the eve of the coup. The article does not provide the Staffel's strength, individual aircraft, codes or precise airfield on that date, but <https://ww2.dk> does, for the entire Gruppe I in <https://www.ww2.dk/oob/bestand/njagd/binjg100.html>.
 
 ## 23-24 August 1944 withdrawal
 
