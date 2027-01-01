@@ -70,7 +70,11 @@ The tail codes were W7+xL, M and N for the individual 2., 3. and 4. Staffels of 
 
 Even though 2./NJG 100 originated as 10./NJG 5, a photograph of another NJG 5 Staffel does not establish continuity of aircraft or personnel. Perhaps the C9 code may have survived on stragglers for a brief period of time, W7 was implemented systematically thereafter the migration from 10./NJG 5.
 
-## References
+### Decals
+
+Use Xtradecal X48013.
+
+### References
 
 - <https://biblioteca-digitala.ro/reviste/carte/arhivele-nationale/23-AUGUST-1944-DOCUMENTE-1944-1945_vol-IV_1985.pdf>
 - <https://biblioteca-digitala.ro/reviste/aeronautica/05_aeronautica_05_1993.pdf>
